@@ -1,8 +1,3 @@
-##### Assignment-6-DA  
-##### Name-Abhimanyu vashishtha  
-##### Rollno-DA25C001
-
-The Assignment-6.ipnyb contains the code
 
 ##### 🧾 Summary
 
